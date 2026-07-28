@@ -1,0 +1,10 @@
+output/
+__pycache__/
+*.pyc
+*.pyo
+.git/
+.gitignore
+build/
+dist/
+*.log
+.DS_Store
